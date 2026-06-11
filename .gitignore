@@ -1,0 +1,25 @@
+# Secrets — never commit
+.env
+*.env
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated output
+output/
+
+# Windows junk
+*:Zone.Identifier
+*Zone.Identifier

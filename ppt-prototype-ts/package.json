@@ -1,0 +1,30 @@
+{
+  "name": "ppt-prototype-ts",
+  "version": "0.1.0",
+  "description": "TypeScript/Node port of the deck generator: data.json -> LLM deck spec -> pptxgenjs render, with website brand/image tools and an inline preview. Lifts to Azure Functions (Linux, Node).",
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc",
+    "demo": "ts-node src/demo.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32",
+    "@opentelemetry/api": "^1.9",
+    "@opentelemetry/exporter-trace-otlp-proto": "^0.54",
+    "@opentelemetry/resources": "^1.27",
+    "@opentelemetry/sdk-trace-node": "^1.27",
+    "@opentelemetry/semantic-conventions": "^1.27",
+    "@traceloop/node-server-sdk": "^0.27.0",
+    "cheerio": "^1.0",
+    "dotenv": "^16.4",
+    "playwright": "^1.48",
+    "pptxgenjs": "^3.12",
+    "sharp": "^0.33"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0",
+    "ts-node": "^10.9",
+    "tslab": "^1.0",
+    "typescript": "^5.6"
+  }
+}

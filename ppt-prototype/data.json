@@ -1,0 +1,29 @@
+{
+  "topic": "Helios — Solar Microgrid Platform",
+  "audience": "Series A investors",
+  "goal": "Convince investors to fund a $6M round",
+  "facts": {
+    "problem": "1.2B people lack reliable electricity; diesel generators are dirty and expensive.",
+    "solution": "Modular solar microgrids with smart metering, deployable in 48 hours.",
+    "traction": {
+      "deployments": 42,
+      "countries": ["Kenya", "Nigeria", "India"],
+      "customers_served": 18000,
+      "mrr_usd": 75000,
+      "growth_mom_pct": 22
+    },
+    "team": [
+      "Ada Obi — CEO, ex-Tesla Energy",
+      "Liam Chen — CTO, ex-SpaceX power systems",
+      "Priya Rao — COO, 10y off-grid energy"
+    ],
+    "market_size_usd_b": 48,
+    "ask": "$6M Series A for manufacturing scale-up and 3 new markets",
+    "use_of_funds": {
+      "manufacturing": 0.4,
+      "market_expansion": 0.35,
+      "rnd": 0.15,
+      "operations": 0.1
+    }
+  }
+}

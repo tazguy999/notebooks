@@ -1,0 +1,25 @@
+# Local observability backend for the deck generator.
+# One image = traces (Tempo) + metrics (Prometheus) + logs (Loki) behind Grafana.
+#
+#   docker compose -f observability/docker-compose.yml up -d
+#   Grafana:  http://localhost:3000  (admin/admin) → Explore → Tempo
+#   OTLP in:  localhost:4317 (grpc) / 4318 (http)
+#
+# Receives BOTH the notebook's Anthropic LLM traces (service.name=ppt-prototype-notebook)
+# and Claude Code's session metrics/logs (configured in ~/.claude/settings.json).
+services:
+  otel-lgtm:
+    image: grafana/otel-lgtm
+    container_name: otel-lgtm
+    restart: unless-stopped
+    ports:
+      - "3000:3000"   # Grafana UI
+      - "4317:4317"   # OTLP gRPC
+      - "4318:4318"   # OTLP HTTP
+    volumes:
+      # Persist Grafana state (dashboards, etc.) across restarts. Trace/metric data
+      # is ephemeral by design for local dev — remove this line for a clean slate.
+      - otel-grafana:/data/grafana
+
+volumes:
+  otel-grafana:
